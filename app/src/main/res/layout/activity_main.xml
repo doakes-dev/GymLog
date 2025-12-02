@@ -35,12 +35,11 @@
         android:layout_height="40dp"
         android:layout_marginStart="8dp"
         android:layout_marginTop="8dp"
+        android:hint="@string/enter_an_exercise"
         android:inputType="textAutoComplete"
         android:padding="8dp"
         app:layout_constraintBaseline_toBaselineOf="@id/exerciseLabelTextView"
-        app:layout_constraintStart_toEndOf="@+id/exerciseLabelTextView"
-        android:hint="@string/enter_an_exercise"
-        />
+        app:layout_constraintStart_toEndOf="@+id/exerciseLabelTextView" />
 
     <TextView
         android:id="@+id/weightLabelTextView"
@@ -51,8 +50,7 @@
         android:text="Weight"
         android:textSize="24sp"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/exerciseLabelTextView"
-        />
+        app:layout_constraintTop_toBottomOf="@+id/exerciseLabelTextView" />
 
     <EditText
         android:id="@+id/weightInputEditText"
@@ -63,8 +61,7 @@
         android:inputType="number|numberDecimal"
         android:padding="8dp"
         app:layout_constraintBaseline_toBaselineOf="@id/weightLabelTextView"
-        app:layout_constraintStart_toEndOf="@id/weightLabelTextView"
-        />
+        app:layout_constraintStart_toEndOf="@id/weightLabelTextView" />
 
     <TextView
         android:id="@+id/repLabelTextView"
@@ -75,8 +72,7 @@
         android:text="@string/reps"
         android:textSize="24sp"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/weightLabelTextView"
-        />
+        app:layout_constraintTop_toBottomOf="@+id/weightLabelTextView" />
 
     <EditText
         android:id="@+id/repInputEditText"
@@ -87,10 +83,10 @@
         android:inputType="number|numberDecimal"
         android:padding="8dp"
         app:layout_constraintBaseline_toBaselineOf="@id/repLabelTextView"
-        app:layout_constraintStart_toEndOf="@id/repLabelTextView"
-        />
-    
+        app:layout_constraintStart_toEndOf="@id/repLabelTextView" />
+
     <Button
+        android:id="@+id/logButton"
         android:layout_width="390dp"
         android:layout_height="200dp"
         android:layout_marginTop="16dp"
@@ -98,7 +94,6 @@
         android:textSize="36sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/repInputEditText"
-        />
+        app:layout_constraintTop_toBottomOf="@id/repInputEditText" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
