@@ -5,6 +5,7 @@ import androidx.room.PrimaryKey;
 
 import com.example.gymlog.database.GymLogDatabase;
 
+
 import java.util.Objects;
 
 @Entity(tableName = GymLogDatabase.USER_TABLE)
