@@ -7,4 +7,8 @@
     <string name="reps">Reps</string>
     <string name="log">Log!</string>
     <string name="nothing_to_show_time_to_hit_the_gym">Nothing to show. Time to hit the gym!</string>
+    <string name="welcome_to_the_gymlog_please_sign_in">Welcome to the GymLog. Please Sign In.</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login!</string>
 </resources>
